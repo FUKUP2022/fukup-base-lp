@@ -616,6 +616,8 @@
     }
     .usage-title { font-size: 14px; font-weight: 700; color: var(--green); margin-bottom: 10px; letter-spacing: 0.04em; }
     .usage-text { font-size: 14px; color: var(--text-mid); line-height: 1.9; }
+    .usage-photo-row { display: flex; gap: 8px; margin-bottom: 16px; }
+    .usage-photo-row img { width: 50%; height: 140px; object-fit: cover; border-radius: 2px; }
     @media (min-width: 640px) {
       .usage-grid { grid-template-columns: repeat(2, 1fr); }
     }
@@ -1090,16 +1092,6 @@
           <p class="facility-desc">冷暖房完備の更衣室兼休憩所をご用意。着替えや荷物置き、ちょっとした休憩にもご利用いただけます。女性のお客様にも安心してご来場いただけます。</p>
         </div>
       </div>
-      <div class="facility-item reveal reveal-d2">
-        <div class="facility-photo two-img">
-          <img src="parking.jpg" alt="駐車場" loading="lazy">
-          <img src="restroom.jpg" alt="トイレ" loading="lazy">
-        </div>
-        <div class="facility-text">
-          <div class="facility-name">駐車場・トイレ</div>
-          <p class="facility-desc">無料駐車場を完備。56台まで駐車可能なので、団体・大人数でのご利用でも安心です。清潔なトイレもご用意していますので、快適にお過ごしいただけます。</p>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -1111,6 +1103,14 @@
     <h2 class="section-h tc reveal reveal-d1">ご利用にあたって</h2>
     <div class="gold-line reveal reveal-d2"></div>
     <div class="usage-grid">
+      <div class="usage-item reveal">
+        <div class="usage-photo-row">
+          <img src="parking.jpg" alt="那珂川市が設置する公共駐車場" loading="lazy">
+          <img src="restroom.jpg" alt="公園内の公衆トイレ" loading="lazy">
+        </div>
+        <div class="usage-title">駐車場・トイレについて</div>
+        <p class="usage-text">五ケ山クロスリバーパーク内には、那珂川市が設置する公共駐車場(無料・56台)がございます。トイレも公園内の公衆トイレをご利用いただけます。</p>
+      </div>
       <div class="usage-item reveal">
         <div class="usage-title">服装について</div>
         <p class="usage-text">サウナをご利用される方は、水着または濡れても良い服装をご準備ください。サウナハット・ポンチョ・タオル・水着のレンタルもございますので、手ぶらでもサウナをお楽しみいただけます。</p>
