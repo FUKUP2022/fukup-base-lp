@@ -298,7 +298,7 @@
     .pitch { min-height: 560px; display: flex; align-items: center; }
     .sauna-pitch { margin-top: 2px; background-color: #0a190a; }
     .sauna-pitch .pitch-bg {
-      background-image: url('sauna-bg.jpg');
+      background-image: url('sauna-deck.jpg');
       background-position: center center;
       background-size: cover;
       background-repeat: no-repeat;
@@ -568,7 +568,7 @@
     .fdot.active { background: var(--green); }
     .bbq-slider-text { padding: 20px 0 0; text-align: center; }
     @media (min-width: 640px) {
-      .bbq-slide { flex: 0 0 calc((100% - 16px) / 3); aspect-ratio: 3/2; }
+      .bbq-slide { flex: 0 0 calc((100% - 8px) / 2); aspect-ratio: 3/2; }
       .fslider-dots { display: none; }
     }
     /* Sauna grid */
@@ -775,7 +775,7 @@
     <p class="hero-desc">
       福岡市内から車で約1時間。<br>
       清流と森に囲まれた場所で、<br>
-      BBQ・川遊び・テントサウナを楽しめるアウトドア施設です。
+      BBQ・テントサウナを楽しめます。
     </p>
     <div class="hero-btns">
       <a href="#cta" class="btn-line large">
@@ -799,8 +799,9 @@
         仲間と囲む炭火と、<br>流れる清流のそばで。
       </p>
       <p class="about-body reveal reveal-d3">
-        五ケ山クロスリバーパーク内に佇む、アウトドアBBQ＆サウナ施設。清流を望みながら、手ぶらBBQ・持ち込みBBQ・テントサウナをお楽しみいただけます。<br><br>
-        友人グループ、カップル、家族連れ、会社のチームイベントまで。自然に囲まれた場所で、ゆっくり過ごせる特別な一日をお届けします。
+        清流を望みながら、手ぶらBBQ・持ち込みBBQ・テントサウナをお楽しみいただけます。<br><br>
+        友人グループ、カップル、家族連れ、会社のチームイベントまで。自然に囲まれた場所で、ゆっくり過ごせる特別な一日をお届けします。<br><br>
+        BBQ・サウナは、那珂川市の使用許可に基づき、公園内の一部を利用して提供するサービスです。常設ではなく、許可された範囲内で営業しています。
       </p>
     </div>
   </div>
@@ -843,7 +844,7 @@
   <div class="pitch-bg"></div>
   <div class="pitch-content">
     <p class="label reveal" style="color:var(--gold)">SAUNA</p>
-    <h2 class="section-h white reveal reveal-d1" style="margin-bottom:16px">サウナ × 天然水風呂。</h2>
+    <h2 class="section-h white reveal reveal-d1" style="margin-bottom:16px">サウナ。</h2>
     <p style="color:rgba(255,255,255,0.6);font-size:14px;margin-bottom:48px;" class="reveal reveal-d1">詳細の料金は下のプランセクションをご確認ください。</p>
     <div class="pitch-prices reveal reveal-d2">
       <div class="pitch-price-card">
@@ -877,8 +878,8 @@
       </div>
       <div class="feature-card reveal reveal-d3">
         <div class="feature-num">03</div>
-        <h3 class="feature-title">川沿いのサウナで<br>整う体験も</h3>
-        <p class="feature-text">BBQだけでなく、テントサウナと那珂川の天然水風呂を組み合わせたサウナプランも。自然の中で心身を深くリセット。</p>
+        <h3 class="feature-title">川沿いで<br>サウナを体験</h3>
+        <p class="feature-text">BBQだけでなく、テントサウナプランも。自然の中で心身を深くリセット。</p>
       </div>
     </div>
   </div>
@@ -904,9 +905,9 @@
             <img src="IMG_8350.JPG" alt="テントサウナ" loading="lazy">
             <img src="sauna-stove.jpg" alt="薪コンロ" loading="lazy">
           </div>
-          <div class="plan-hero-photo-label">SAUNA PLAN — テントサウナ × 天然水風呂 × 外気浴</div>
+          <div class="plan-hero-photo-label">SAUNA PLAN — テントサウナ × 外気浴</div>
         </div>
-        <p class="plan-desc reveal">山と川に囲まれた自然空間で、ゆっくり3時間サウナをお楽しみいただけます。サウナの後は清流へ。人工の水風呂では味わえない自然の冷たさを体感できます。</p>
+        <p class="plan-desc reveal">山と川に囲まれた自然空間で、ゆっくり3時間サウナをお楽しみいただけます。自然の中で、心身を深くリセットできます。</p>
 
         <table class="price-table reveal">
           <thead><tr><th>人数</th><th>グループ合計料金（3時間）</th></tr></thead>
@@ -1042,15 +1043,14 @@
 <section class="section facility" id="facility">
   <div class="container">
     <p class="label tc reveal">Facility</p>
-    <h2 class="section-h tc reveal reveal-d1">施設紹介</h2>
+    <h2 class="section-h tc reveal reveal-d1">サービス</h2>
     <div class="gold-line reveal reveal-d2"></div>
     <!-- BBQ エリア スライダー -->
     <div class="bbq-slider-wrap reveal">
       <div class="bbq-slider-outer">
         <div class="bbq-slider" id="bbqSlider">
-          <div class="bbq-slide"><img src="bbq-area1.jpg" alt="BBQエリア" loading="lazy"></div>
-          <div class="bbq-slide"><img src="bbq-area3.jpg" alt="BBQエリア" loading="lazy"></div>
-          <div class="bbq-slide"><img src="bbq-area4.jpg" alt="BBQエリア" loading="lazy"></div>
+          <div class="bbq-slide"><img src="bbq-area1.jpg" alt="BBQ" loading="lazy"></div>
+          <div class="bbq-slide"><img src="bbq-area4.jpg" alt="BBQ" loading="lazy"></div>
         </div>
         <button class="fslider-btn fslider-prev" id="bbqPrev">&#8249;</button>
         <button class="fslider-btn fslider-next" id="bbqNext">&#8250;</button>
@@ -1058,10 +1058,9 @@
       <div class="fslider-dots" id="bbqDots">
         <span class="fdot active"></span>
         <span class="fdot"></span>
-        <span class="fdot"></span>
       </div>
       <div class="bbq-slider-text">
-        <div class="facility-name">BBQエリア</div>
+        <div class="facility-name">BBQ</div>
         <p class="facility-desc">炭火を囲んで、仲間と過ごす特別な時間。<br>手ぶらでもOK、持ち込みでもOK。<br><span class="highlight-gold">最大100名様まで</span>の団体利用にも対応しています。</p>
       </div>
     </div>
@@ -1114,10 +1113,6 @@
         <p class="usage-text">五ケ山クロスリバーパーク内には、那珂川市が設置する公共駐車場(無料・56台)がございます。トイレも公園内の公衆トイレをご利用いただけます。</p>
       </div>
       <div class="usage-item reveal">
-        <div class="usage-title">お子様・ペットも大歓迎</div>
-        <p class="usage-text">お子様もペットも一緒にお楽しみいただけます。サウナは小学生以上を推奨（保護者同伴必須）、川遊びは必ず保護者の監視のもとお願いいたします。ペットはリードを着用の上ご来場ください。</p>
-      </div>
-      <div class="usage-item reveal">
         <div class="usage-title">服装について</div>
         <p class="usage-text">サウナをご利用される方は、水着または濡れても良い服装をご準備ください。サウナハット・ポンチョ・タオル・水着のレンタルもございますので、手ぶらでもサウナをお楽しみいただけます。</p>
       </div>
@@ -1135,9 +1130,8 @@
       </div>
       <div class="usage-item reveal">
         <div class="usage-title">団体・貸切利用</div>
-        <p class="usage-text">最大100名様まで対応可能です。会社のチームビルディングや大人数のイベントなど、貸切でのご利用もお気軽にご相談ください。</p>
+        <p class="usage-text">最大100名様まで対応可能です。会社のチームビルディングや大人数のイベントなど、貸切でのご利用もお気軽にご相談ください。<br>※リバーパーク内を全て貸切することはできません。</p>
       </div>
-      <div class="usage-item reveal"></div>
     </div>
   </div>
 </section>
